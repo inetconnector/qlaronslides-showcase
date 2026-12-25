@@ -1,13 +1,13 @@
 Imports System
-Imports CleanSlides
+Imports VrelonSlides
 
 Module Program
     Function Main() As Integer
-        Dim ver As String = CleanSlidesPresentation.EngineVersion
+        Dim ver As String = VrelonSlidesPresentation.EngineVersion
         If ver <> "1.0.0" Then Return 1
 
         Dim eventCount As Integer = 0
-        Using pres As New CleanSlidesPresentation()
+        Using pres As New VrelonSlidesPresentation()
             AddHandler pres.SlideAdding, Sub(s, e)
                                              eventCount += 1
                                              If e.Title = "BLOCKED" Then e.Cancel = True
@@ -18,7 +18,7 @@ Module Program
             pres.Title = "VB.NET Keynote 2026"
             pres.Author = "RenderLabels"
             Dim s1 = pres.Slides.Add("Willkommen")
-            s1.AddTextBox("CleanSlides für .NET 8 (C# & VB.NET)")
+            s1.AddTextBox("VrelonSlides für .NET 8 (C# & VB.NET)")
             If pres.Slides.Add("BLOCKED") IsNot Nothing Then Return 2
             If pres.Slides.Count <> 1 Then Return 3
 

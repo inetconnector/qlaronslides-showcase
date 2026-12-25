@@ -1,12 +1,12 @@
 <?php
 declare(strict_types=1);
 /**
- * CleanSlides — PHP 8.x FFI Integration Example (Zero Composer Dependencies).
+ * VrelonSlides — PHP 8.x FFI Integration Example (Zero Composer Dependencies).
  */
-$libPath = getenv('RENDERLABELS_SDK_LIB') ?: './cleanslides_ffi.so';
+$libPath = getenv('RENDERLABELS_SDK_LIB') ?: './vrelonslides_ffi.so';
 if (!is_file($libPath)) {
-    echo "CleanSlides PHP FFI Demo — Set RENDERLABELS_SDK_LIB to cleanslides_ffi.dll/.so\n";
+    echo "VrelonSlides PHP FFI Demo — Set RENDERLABELS_SDK_LIB to vrelonslides_ffi.dll/.so\n";
     exit(0);
 }
-$ffi = FFI::cdef("const char* cleanslides_version(void);", $libPath);
-echo "CleanSlides Engine Version: " . FFI::string($ffi->cleanslides_version()) . "\n";
+$ffi = FFI::cdef("const char* vrelonslides_version(void);", $libPath);
+echo "VrelonSlides Engine Version: " . FFI::string($ffi->vrelonslides_version()) . "\n";

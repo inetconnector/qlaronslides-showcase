@@ -1,20 +1,20 @@
 using System;
 using System.Collections.Generic;
-using CleanSlides;
+using VrelonSlides;
 
 class Program
 {
     static int Main()
     {
-        string ver = CleanSlidesPresentation.EngineVersion;
+        string ver = VrelonSlidesPresentation.EngineVersion;
         if (ver != "1.0.0") return 1;
 
         var events = new List<string>();
-        using var pres = new CleanSlidesPresentation();
+        using var pres = new VrelonSlidesPresentation();
 
         pres.PresentationPropertyChanged += (_, e) => events.Add($"prop:{e.Scope}.{e.Key}={e.NewValue}");
         pres.SlideAdding += (_, e) => { if (e.Title == "FORBIDDEN") { events.Add("veto:slide"); e.Cancel = true; } };
-        pres.SlideAdded += (s, e) => events.Add($"slide:{e.SlideIndex}@{((CleanSlidesPresentation)s!).Title}");
+        pres.SlideAdded += (s, e) => events.Add($"slide:{e.SlideIndex}@{((VrelonSlidesPresentation)s!).Title}");
         pres.ShapeAdded += (_, id) => events.Add($"shape:{id}");
         pres.AfterSave += (_, e) => events.Add($"save:{e.Format}:{e.ByteCount}");
         pres.AfterRender += (_, bytes) => events.Add($"pdf:{bytes}");
@@ -43,7 +43,7 @@ class Program
         string svg = s1.RenderSvg();
         if (pptx.Length < 500 || pdf.Length < 500 || !svg.Contains("<svg")) return 5;
 
-        using var reopened = CleanSlidesPresentation.Open(pptx);
+        using var reopened = VrelonSlidesPresentation.Open(pptx);
         if (reopened.Title != "Q4 Executive Deck" || reopened.Slides.Count != 2) return 6;
         if (!events.Contains("veto:slide")) return 7;
 

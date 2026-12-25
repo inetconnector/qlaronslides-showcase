@@ -1,4 +1,4 @@
-"""CleanSlides Enterprise Scenario — Native Cancel/Veto Events, Multi-Slide Deck & PDF/UA-1 Export."""
+"""VrelonSlides Enterprise Scenario — Native Cancel/Veto Events, Multi-Slide Deck & PDF/UA-1 Export."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "python"))
@@ -18,7 +18,7 @@ def main():
         pptx = pres.save("pptx")
         pdf = pres.to_pdf(2, 0)
         assert pptx.startswith(b"PK") and pdf.startswith(b"%PDF-") and len(seen) == 1
-        print(f"PASS cleanslides enterprise: slides={pres.slide_count}, veto=OK, pptx={len(pptx)}B, pdf={len(pdf)}B")
+        print(f"PASS vrelonslides enterprise: slides={pres.slide_count}, veto=OK, pptx={len(pptx)}B, pdf={len(pdf)}B")
 
 if __name__ == "__main__":
     main()

@@ -1,6 +1,6 @@
-# CleanSlides v1.0.0 — Integrationsarchitektur
+# VrelonSlides v1.0.0 — Integrationsarchitektur
 
 1. **Host-Anwendung** (Python, C#, Go, Rust, Java, PHP, C/C++ oder Browser-WASM) übergibt strukturierte Eingaben (`samples/inputs/board_deck.json`).
-2. **Stabile C-ABI / WASM-Grenze** (`cleanslides_ffi`) arbeitet deterministisch und 100 % ohne Netzwerkkontakt.
-3. **Offline-Ed25519-Lizenzierung** (`CLEANSLIDES1.0-1....`) prüft Lizenzen vollständig air-gapped.
+2. **Stabile C-ABI / WASM-Grenze** (`vrelonslides_ffi`) arbeitet deterministisch und 100 % ohne Netzwerkkontakt.
+3. **Offline-Ed25519-Lizenzierung** (`VRELONSLIDES1.0-1....`) prüft Lizenzen vollständig air-gapped.
 4. **Verifizierte Lieferkette:** BSI TR-03183-2 CycloneDX 1.6 SBOM unter https://renderlabels.com/sbom/.

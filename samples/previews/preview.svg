@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="614" viewBox="0 0 780 614">
 <rect width="100%" height="100%" fill="#0f172a" rx="12"/>
-<text x="24" y="34" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16" font-weight="700">CleanSlides 1.0 — Measured CLI Latency (p50 ms, Windows x64 Release)</text>
+<text x="24" y="34" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="16" font-weight="700">VrelonSlides 1.0 — Measured CLI Latency (p50 ms, Windows x64 Release)</text>
 <text x="24" y="73" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="12">PPTX Demo Generate (4 slides)</text>
 <rect x="300" y="58" width="123.7" height="20" rx="4" fill="#f59e0b"/>
 <text x="431.7" y="73" fill="#f8fafc" font-family="monospace" font-size="12">15.2 ms</text>
